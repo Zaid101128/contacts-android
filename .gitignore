@@ -1,0 +1,19 @@
+# Android / Gradle
+*.iml
+.gradle
+/build
+app/build
+
+# Android Studio
+/.idea
+
+# Local config (NO subir)
+local.properties
+
+# Native build
+.externalNativeBuild
+.cxx
+
+# OS
+.DS_Store
+Thumbs.db
